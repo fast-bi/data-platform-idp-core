@@ -1,0 +1,31 @@
+/* admin/resources/css/styles.css file */
+/* Override global colors */
+:root {
+    --pf-global--primary-color--100: #5e626666;
+    --pf-v5-global--primary-color--100: #5e626666;
+    --pf-global--primary-color--200: #d00000;
+    --pf-v5-global--primary-color--200: #d00000;
+    --pf-global--active-color--100: #6788ff;
+
+    --pf-global--BackgroundColor--dark-300: #7588a8;
+    --pf-v5-global--BackgroundColor--dark-300: #7588a8;
+    --pf-global--BackgroundColor--dark-100: #454d5c;
+    --pf-v5-global--BackgroundColor--dark-100: #454d5c;
+    --pf-global--BackgroundColor--dark-200: #5e626666;
+    --pf-v5-global--BackgroundColor--dark-200: #5e626666;
+    --pf-v5-global--BorderColor--200: #000000;
+    --pf-v5-global--BorderColor--300: #000000;
+  }
+
+img.keycloak__pageheader_brand {
+    height: 65px;
+}
+
+.keycloak.keycloak__dashboard_icon {
+  height: 85px;
+  max-width: 114px;
+}
+
+.pf-v5-c-brand {
+  background: #000000bd;
+}

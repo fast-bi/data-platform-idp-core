@@ -1,0 +1,33 @@
+/* login/resources/css/styles.css */
+.card-pf {
+    border-color: #0000007d;
+    background: #00000024;
+}
+
+#kc-login {
+    background-color: #7588a8;
+}
+
+#kc-login:hover {
+    background-color: #7588a8;
+}
+
+.kc-social-gray {
+    color: #fafafa;
+}
+
+hr {
+    border-top: 1px solid #2c2c2c;
+}
+
+.pf-c-button.pf-m-control {
+    --pf-c-button--after--BorderColor: #2120201a #2120201a var(--pf-c-button--m-control--after--BorderBottomColor) #2120201a;
+}
+
+/* Override global primary color 100 and 200*/
+:root {
+    --pf-global--primary-color--100: #7588a8;
+    --pf-global--primary-color--200: #2c2c2c;
+    --pf-global--BackgroundColor--100: #00000024;
+    --pf-global--active-color--100: 
+}
