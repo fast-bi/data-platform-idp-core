@@ -1,5 +1,5 @@
 # Use the specified Bitnami Keycloak image as the base
-FROM docker.io/bitnami/keycloak:26.3.3
+FROM bitnamilegacy/keycloak:26.3.3
 LABEL maintainer=support@fast.bi
 
 # Switch to root user to have permission to copy files
