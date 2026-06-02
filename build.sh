@@ -11,11 +11,11 @@ catch() {
 }
 trap 'catch $? $LINENO' EXIT
 
-keycloak_version="v26.3.2"
+keycloak_version="v26.6.2"
 
 docker buildx build . \
   --pull \
-  --tag europe-central2-docker.pkg.dev/fast-bi-common/bi-platform/tsb-fastbi-idp-core:${keycloak_version} \
-  --tag europe-central2-docker.pkg.dev/fast-bi-common/bi-platform/tsb-fastbi-idp-core:latest \
+  --tag 4fastbi/data-platform-idp-core:${keycloak_version} \
+  --tag 4fastbi/data-platform-idp-core:latest \
   --platform linux/amd64 \
   --push
